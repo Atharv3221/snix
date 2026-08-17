@@ -26,4 +26,5 @@ func GetUsers(w http.ResponseWriter, r *http.Request) {
 
 func Health(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(200)
+	w.Write([]byte("Mock server is healthy"))
 }
